@@ -290,7 +290,7 @@ function generateMap(rng) {
     rowNodes.forEach((node, i) => {
       const spread = rowNodes.length === 1 ? 0.5 : 0.16 + 0.68 * (i / (rowNodes.length - 1));
       node.x = W * spread + (node.row > 0 && node.row < 8 ? rng.int(-26, 26) : 0);
-      node.y = H - 44 - node.row * ((H - 96) / 8) + (node.row > 0 && node.row < 8 ? rng.int(-9, 9) : 0);
+      node.y = H - 68 - node.row * ((H - 120) / 8) + (node.row > 0 && node.row < 8 ? rng.int(-9, 9) : 0);
     });
   }
   // Edges: each node reaches 1-2 nodes above it; every node above is reachable.
